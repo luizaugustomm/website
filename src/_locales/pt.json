@@ -26,7 +26,8 @@
     "legend": "Legenda",
     "awardLabel": "Prêmio formal",
     "impactLabel": "Alto impacto",
-    "sproutLabel": "Artigo fundador de agenda"
+    "sproutLabel": "Artigo fundador de agenda",
+    "loadMore": "Carregar mais"
   },
   "projects": {
     "title": "Projetos",
@@ -43,7 +44,8 @@
   "areas": {
     "data-literacy": "Letramento em Dados",
     "sustainable-hci": "IHC Sustentável",
-    "visualization": "Visualização para Comunicação"
+    "visualization": "Visualização para Comunicação",
+    "other": "Outro"
   },
   "opportunities": {
     "openPositionsTitle": "Vagas Abertas",

@@ -26,7 +26,8 @@
     "legend": "Legend",
     "awardLabel": "Formal award",
     "impactLabel": "High impact",
-    "sproutLabel": "Agenda-setting paper"
+    "sproutLabel": "Agenda-setting paper",
+    "loadMore": "Load more"
   },
   "projects": {
     "title": "Projects",
@@ -43,7 +44,8 @@
   "areas": {
     "data-literacy": "Data Literacy",
     "sustainable-hci": "Sustainable HCI",
-    "visualization": "Visualization for Communication"
+    "visualization": "Visualization for Communication",
+    "other": "Other"
   },
   "opportunities": {
     "openPositionsTitle": "Open Positions",

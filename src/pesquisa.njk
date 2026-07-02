@@ -36,8 +36,19 @@ permalink: /pesquisa/
     <span class="pub-legend__item">{{ pubIcon("sprout") }} {% t "research.sproutLabel" %}</span>
   </div>
 
+  {% set cutoffYear = currentYear - 5 %}
+  {% set recentPubs = [] %}
+  {% set olderPubs = [] %}
+  {% for pub in publications | sort(true, false, "year") %}
+    {% if pub.year >= cutoffYear %}
+      {% set _ = recentPubs.push(pub) %}
+    {% else %}
+      {% set _ = olderPubs.push(pub) %}
+    {% endif %}
+  {% endfor %}
+
   <div class="pub-list">
-    {% for pub in publications | sort(true, false, "year") %}
+    {% for pub in recentPubs %}
     <div class="pub-row" id="pub-{{ pub.id }}">
       <div class="pub-row__bar" style="background:#27538F;"></div>
       <div>
@@ -61,5 +72,40 @@ permalink: /pesquisa/
       </div>
     </div>
     {% endfor %}
+    {% if olderPubs.length %}
+    <div class="pub-list__older" data-pub-older hidden>
+      {% for pub in olderPubs %}
+      <div class="pub-row" id="pub-{{ pub.id }}">
+        <div class="pub-row__bar" style="background:#27538F;"></div>
+        <div>
+          <div class="pub-row__head">
+            <h3 class="pub-row__title">{{ pub.title }}</h3>
+            <div class="pub-row__badges">
+              {{ pubIcon(pub.icon) }}
+              <span class="tag" style="border-color:#27538F;color:#27538F;">{% t "areas." + pub.area %}</span>
+            </div>
+          </div>
+          <div class="pub-row__meta">
+            <span class="pub-row__authors">{{ pub.authors }}</span>
+            {% if pub.url %}
+            <a class="pub-row__pdf" href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+            {% endif %}
+          </div>
+        </div>
+        <div class="pub-row__side">
+          <span class="tag tag-fill-accent">{{ pub.venue }}</span>
+          <span class="pub-row__year">{{ pub.year }}</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
   </div>
+  {% if olderPubs.length %}
+  <div class="pub-list__load-more">
+    <button type="button" class="btn btn-outline" data-pub-load-more>{% t "research.loadMore" %}</button>
+  </div>
+  {% endif %}
 </section>
+
+<script src="/js/publications.js" defer></script>

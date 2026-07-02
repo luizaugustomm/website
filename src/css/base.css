@@ -12,6 +12,7 @@ main { flex: 1; }
 button { font-family: inherit; }
 a { color: inherit; }
 img { max-width: 100%; display: block; }
+h1, h2, h3, h4 { overflow-wrap: break-word; }
 
 /* Bilingual content toggle — client JS sets html[data-lang] */
 html[data-lang="pt"] [data-lang="en"] { display: none; }
