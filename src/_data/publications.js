@@ -172,6 +172,13 @@ function dedupe(records) {
   return [...byTitle.values()];
 }
 
+// A paper can carry more than one badge (e.g. both a formal award and
+// agenda-setting), so every matching entry is kept, not just the first.
+function withHighlight(pub) {
+  const matches = highlights.filter((h) => h.id === pub.id);
+  return { ...pub, highlights: matches.map((h) => ({ icon: h.icon, label: h.label })) };
+}
+
 module.exports = async function () {
   let records = [];
   try {
@@ -179,13 +186,12 @@ module.exports = async function () {
     records = dedupe(perPid.flat());
   } catch (err) {
     // Offline build environment — fall back to the static snapshot below.
-    return FALLBACK;
+    return FALLBACK.map(withHighlight);
   }
 
   const fromDblp = records.map((rec) => {
     const enrich = ENRICHMENT[rec.key];
     const id = enrich ? enrich.id : slugify(rec.title);
-    const hl = highlights.find((h) => h.id === id);
     return {
       id,
       title: rec.title,
@@ -194,15 +200,8 @@ module.exports = async function () {
       area: enrich ? enrich.area : "other",
       authors: rec.authors,
       url: rec.url,
-      icon: hl ? hl.icon : null,
-      highlightLabel: hl ? hl.label : null,
     };
   });
 
-  const manual = MANUAL_ONLY.map((pub) => {
-    const hl = highlights.find((h) => h.id === pub.id);
-    return { ...pub, icon: hl ? hl.icon : null, highlightLabel: hl ? hl.label : null };
-  });
-
-  return [...fromDblp, ...manual];
+  return [...fromDblp, ...MANUAL_ONLY].map(withHighlight);
 };

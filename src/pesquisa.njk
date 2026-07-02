@@ -55,7 +55,7 @@ permalink: /pesquisa/
         <div class="pub-row__head">
           <h3 class="pub-row__title">{{ pub.title }}</h3>
           <div class="pub-row__badges">
-            {{ pubIcon(pub.icon) }}
+            {% for hl in pub.highlights %}{{ pubIcon(hl.icon) }}{% endfor %}
             <span class="tag" style="border-color:#27538F;color:#27538F;">{% t "areas." + pub.area %}</span>
           </div>
         </div>
@@ -81,7 +81,7 @@ permalink: /pesquisa/
           <div class="pub-row__head">
             <h3 class="pub-row__title">{{ pub.title }}</h3>
             <div class="pub-row__badges">
-              {{ pubIcon(pub.icon) }}
+              {% for hl in pub.highlights %}{{ pubIcon(hl.icon) }}{% endfor %}
               <span class="tag" style="border-color:#27538F;color:#27538F;">{% t "areas." + pub.area %}</span>
             </div>
           </div>

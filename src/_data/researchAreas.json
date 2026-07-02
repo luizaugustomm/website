@@ -6,7 +6,7 @@
       "pt": "Como as pessoas aprendem a ler, questionar e criar visualizações de dados — da educação formal a contextos cotidianos informais.",
       "en": "How people learn to read, question, and create data visualizations — from formal education to informal everyday contexts."
     },
-    "pubs": ["challenges-vis-ed", "dashboard-co-creation"]
+    "pubs": ["challenges-vis-ed"]
   },
   {
     "id": "sustainable-hci",
@@ -15,7 +15,7 @@
       "pt": "Impactos ambientais de artefatos computacionais — de representações físicas de dados à infraestrutura de IA generativa.",
       "en": "Environmental impacts of computing artifacts — from physical data representations to generative AI infrastructure."
     },
-    "pubs": ["from-exploration", "ml-eco-feedback", "ecochat", "hci-terra", "lumiphys"]
+    "pubs": ["from-exploration", "ml-eco-feedback"]
   },
   {
     "id": "visualization",
@@ -24,6 +24,6 @@
       "pt": "Como a visualização de dados é projetada para alcançar o público geral — antropografias, jornalismo de dados e visualização narrativa.",
       "en": "How data visualization is designed to reach general audiences — anthropographics, data journalism, and narrative visualization."
     },
-    "pubs": ["anthropographics", "data-journalism-maps", "anthropographics-prosociality", "resource-allocation-tools", "compassion-in-the-wild", "defamiliarization-situated-vis"]
+    "pubs": ["anthropographics"]
   }
 ]
