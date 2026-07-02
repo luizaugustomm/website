@@ -1,0 +1,55 @@
+---
+layout: base.njk
+title: Oportunidades
+permalink: /oportunidades/
+---
+{% from "macros.njk" import sectionLabel %}
+
+<section class="container-narrow" style="padding: var(--s16) var(--s8);">
+  <div style="margin-bottom: var(--s16);">
+    {{ sectionLabel(('<span data-lang="pt">' + locales.pt.opportunities.openPositionsTitle + '</span><span data-lang="en">' + locales.en.opportunities.openPositionsTitle + '</span>')) }}
+    {% if vacancies.length > 0 %}
+    <div class="projects-grid">
+      {% for v in vacancies %}
+      <div class="card">
+        <h3 class="cta-card__title">{% bi v.title.pt, v.title.en %}</h3>
+        <p class="cta-card__blurb">{% bi v.description.pt, v.description.en %}</p>
+        <a class="btn btn-fill" href="mailto:{{ v.contact }}">{% t "home.email" %}</a>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="vacancies-box">
+      <p>{% t "opportunities.noVacancies" %}</p>
+      <p>{% t "opportunities.seeBelow" %}</p>
+    </div>
+    {% endif %}
+  </div>
+
+  <div style="margin-bottom: var(--s16);">
+    {{ sectionLabel(('<span data-lang="pt">' + locales.pt.opportunities.workWithMeTitle + '</span><span data-lang="en">' + locales.en.opportunities.workWithMeTitle + '</span>')) }}
+    <div class="levels-list">
+      {% for item in opportunities.levels %}
+      <div class="levels-row">
+        <div class="levels-row__label">{% bi item.level.pt, item.level.en %}</div>
+        <p class="levels-row__text">{% bi item.text.pt, item.text.en %}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div>
+    {{ sectionLabel(('<span data-lang="pt">' + locales.pt.opportunities.howIWorkTitle + '</span><span data-lang="en">' + locales.en.opportunities.howIWorkTitle + '</span>')) }}
+    <div class="how-list">
+      {% for item in opportunities.howIWork %}
+      <div class="how-item">
+        <div class="how-item__bar"></div>
+        <div>
+          <h3 class="how-item__title">{% bi item.title.pt, item.title.en %}</h3>
+          <p class="how-item__text">{% bi item.text.pt, item.text.en %}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "ods-relacoes-internacionais",
+    "title": { "pt": "Visualização dos ODS com Relações Internacionais", "en": "SDG Visualization with International Relations" },
+    "type": "teaching",
+    "area": null,
+    "startDate": "2023",
+    "endDate": null,
+    "description": {
+      "pt": "Projeto interdisciplinar com visualizações interativas dos ODS da ONU, desenvolvido com estudantes de Relações Internacionais da UFPE.",
+      "en": "Interdisciplinary project creating interactive visualizations of UN Sustainable Development Goals data, developed with students from International Relations at UFPE."
+    },
+    "partners": ["Relações Internacionais, UFPE"],
+    "outputs": []
+  },
+  {
+    "slug": "prefeitura-recife",
+    "title": { "pt": "Visualização de Dados com a Prefeitura do Recife", "en": "Data Visualization for Recife City Hall" },
+    "type": "extension",
+    "area": null,
+    "startDate": "2024",
+    "endDate": null,
+    "description": {
+      "pt": "Projeto de extensão usando visualização de dados para apoiar servidores públicos a ler e comunicar dados da cidade para cidadãos. Conectado a uma disciplina de graduação.",
+      "en": "Extension project using data visualization to support public servants in reading and communicating city data to citizens. Connected to an undergraduate discipline."
+    },
+    "partners": ["Prefeitura do Recife", "Transparência Brasil / Tá de Pé"],
+    "outputs": []
+  },
+  {
+    "slug": "suppra",
+    "title": { "pt": "SuPPra / Physicalização de Dados Sustentável", "en": "SuPPra / Sustainable Data Physicalization" },
+    "type": "research",
+    "area": "sustainable-hci",
+    "startDate": "2022",
+    "endDate": "2024",
+    "description": {
+      "pt": "Framework para avaliar sustentabilidade ao longo do ciclo de vida de representações físicas de dados — do design e fabricação ao descarte. Apresenta a matriz SuPPra, ferramenta prática para a área.",
+      "en": "A framework for evaluating sustainability across the full lifecycle of physical data representations — from design and fabrication to end-of-life disposal. Introduces the SuPPra matrix, a practical tool for physicalization practitioners."
+    },
+    "partners": ["Inria, França", "UFCG, Brasil"],
+    "outputs": [
+      { "label": "CHI 2024 Best Paper", "url": "https://doi.org/10.1145/3613904.3642248" },
+      { "label": "SuPPra Matrix", "url": "#" }
+    ]
+  },
+  {
+    "slug": "grand-challenges-vis-education",
+    "title": { "pt": "Grandes Desafios em Educação em Visualização", "en": "Grand Challenges in Visualization Education" },
+    "type": "research",
+    "area": "data-literacy",
+    "startDate": "2022",
+    "endDate": "2023",
+    "description": {
+      "pt": "Esforço coletivo para identificar e estruturar os problemas abertos mais urgentes no ensino de visualização de dados. Originado no Dagstuhl Seminar 2022.",
+      "en": "Community effort identifying and structuring the most pressing open problems in teaching data visualization across educational levels. Originated at Dagstuhl Seminar 2022."
+    },
+    "partners": ["Dagstuhl Seminar 2022"],
+    "outputs": [
+      { "label": "IEEE TVCG 2023", "url": "https://doi.org/10.1109/TVCG.2023.3327378" }
+    ]
+  }
+]

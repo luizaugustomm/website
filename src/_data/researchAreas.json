@@ -1,0 +1,29 @@
+[
+  {
+    "id": "data-literacy",
+    "title": { "pt": "Letramento em Dados", "en": "Data Literacy" },
+    "description": {
+      "pt": "Como as pessoas aprendem a ler, questionar e criar visualizações de dados — da educação formal a contextos cotidianos informais.",
+      "en": "How people learn to read, question, and create data visualizations — from formal education to informal everyday contexts."
+    },
+    "pubs": ["challenges-vis-ed"]
+  },
+  {
+    "id": "sustainable-hci",
+    "title": { "pt": "IHC Sustentável", "en": "Sustainable HCI" },
+    "description": {
+      "pt": "Impactos ambientais de artefatos computacionais — de representações físicas de dados à infraestrutura de IA generativa.",
+      "en": "Environmental impacts of computing artifacts — from physical data representations to generative AI infrastructure."
+    },
+    "pubs": ["from-exploration", "ml-eco-feedback", "ecochat", "hci-terra"]
+  },
+  {
+    "id": "visualization",
+    "title": { "pt": "Visualização para Comunicação", "en": "Visualization for Communication" },
+    "description": {
+      "pt": "Como a visualização de dados é projetada para alcançar o público geral — antropografias, jornalismo de dados e visualização narrativa.",
+      "en": "How data visualization is designed to reach general audiences — anthropographics, data journalism, and narrative visualization."
+    },
+    "pubs": ["anthropographics", "data-journalism-maps"]
+  }
+]

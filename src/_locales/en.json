@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Home",
+    "pesquisa": "Research",
+    "projetos": "Projects",
+    "oportunidades": "Opportunities"
+  },
+  "subtitle": "Assistant Professor · CIn-UFPE · VIXE Lab",
+  "home": {
+    "eyebrow": "CIn-UFPE · VIXE Lab",
+    "name": "Luiz Augusto Morais",
+    "akaLabel": "a.k.a. Gusto",
+    "bio": "I'm an assistant professor at CIn-UFPE and leader of the VIXE research team. My research spans three areas: Data Literacy, Sustainable HCI, and Visualization for Communication. I work with journalists, public servants, and communities to design and evaluate technology that actually serves people.",
+    "email": "gusto [at] cin [dot] ufpe [dot] br",
+    "phone": "+55 81 2126 8430, ext. 4369",
+    "address": "C122, Center of Informatics (CIn), UFPE<br>Av. Jorn. Aníbal Fernandes, s/n, Recife, Brazil",
+    "ctaBlurbs": {
+      "pesquisa": "Data literacy, sustainable HCI, and visualization for communication.",
+      "projetos": "Teaching, research and extension projects with demonstrated impact.",
+      "oportunidades": "Undergraduate thesis, IC, master's, PhD and research collaborations."
+    }
+  },
+  "research": {
+    "areasTitle": "Research Areas",
+    "publicationsTitle": "Publications",
+    "legend": "Legend",
+    "awardLabel": "Formal award",
+    "impactLabel": "High impact",
+    "sproutLabel": "Agenda-setting paper"
+  },
+  "projects": {
+    "title": "Projects",
+    "backLink": "← Projects",
+    "partners": "Partners",
+    "outputs": "Outputs",
+    "notFound": "Project not found.",
+    "type": {
+      "research": "Research",
+      "teaching": "Teaching",
+      "extension": "Extension"
+    }
+  },
+  "areas": {
+    "data-literacy": "Data Literacy",
+    "sustainable-hci": "Sustainable HCI",
+    "visualization": "Visualization for Communication"
+  },
+  "opportunities": {
+    "openPositionsTitle": "Open Positions",
+    "noVacancies": "No open positions at the moment.",
+    "seeBelow": "See the \"Work With Me\" section below.",
+    "workWithMeTitle": "Work With Me",
+    "howIWorkTitle": "How I Work"
+  },
+  "footer": {
+    "org": "Centro de Informática · UFPE · Recife"
+  },
+  "langToggle": "PT"
+}

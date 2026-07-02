@@ -1,0 +1,14 @@
+{
+  "name": "gusto-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal academic website — Luiz Augusto Morais (Gusto), CIn-UFPE / VIXE Lab",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve",
+    "debug": "DEBUG=Eleventy* eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1"
+  }
+}

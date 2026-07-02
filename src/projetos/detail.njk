@@ -1,0 +1,61 @@
+---
+layout: base.njk
+pagination:
+  data: projects
+  size: 1
+  alias: proj
+permalink: "/projetos/{{ proj.slug }}/"
+eleventyComputed:
+  title: "{{ proj.title.pt }}"
+---
+{% from "macros.njk" import geoStrip %}
+{% set color = "#27538F" if proj.type == "research" else ("#E41010" if proj.type == "teaching" else "#25652B") %}
+
+<div class="project-detail__bar" style="background:{{ color }};"></div>
+<div class="img-placeholder" style="height:280px;">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--rule)" stroke-width="1.5" aria-hidden="true">
+    <rect x="3" y="3" width="18" height="18"/>
+    <circle cx="8.5" cy="8.5" r="1.5" fill="var(--rule)" stroke="none"/>
+    <path d="M3 15l5-5 4 4 3-3 6 6"/>
+  </svg>
+  <span class="img-placeholder__label"><span data-lang="pt">imagem teaser</span><span data-lang="en">teaser image</span></span>
+</div>
+
+<section class="container-narrow" style="padding: var(--s12) var(--s8);">
+  <a class="project-detail__back" href="/projetos/">{% t "projects.backLink" %}</a>
+
+  <div class="project-card__meta" style="margin-bottom: var(--s6);">
+    <span class="chip" style="background:{{ color }};">{% t "projects.type." + proj.type %}</span>
+    {% if proj.area %}<span class="chip-outline" style="border-color:{{ color }};color:{{ color }};">{% t "areas." + proj.area %}</span>{% endif %}
+    <span class="project-card__dates">{{ proj.startDate }}{% if proj.endDate %}–{{ proj.endDate }}{% else %}<span data-lang="pt">–presente</span><span data-lang="en">–present</span>{% endif %}</span>
+  </div>
+
+  <h1 class="project-detail__title">{% bi proj.title.pt, proj.title.en %}</h1>
+  <p class="project-detail__desc">{% bi proj.description.pt, proj.description.en %}</p>
+
+  <div class="project-detail__grid {% if proj.outputs.length > 0 %}project-detail__grid--split{% endif %}">
+    <div>
+      {{ geoStrip() }}
+      <h2 class="project-detail__heading">{% t "projects.partners" %}</h2>
+      <ul class="project-detail__list">
+        {% for p in proj.partners %}
+        <li class="project-detail__partner">
+          <span class="project-detail__partner-dot" style="background:{{ color }};"></span>
+          {{ p }}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% if proj.outputs.length > 0 %}
+    <div>
+      {{ geoStrip() }}
+      <h2 class="project-detail__heading">{% t "projects.outputs" %}</h2>
+      <ul class="project-detail__list">
+        {% for o in proj.outputs %}
+        <li><a class="project-detail__output-link" href="{{ o.url }}">{{ o.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  </div>
+</section>

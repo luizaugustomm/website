@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} · Luiz Augusto Morais (Gusto)</title>
+<meta name="description" content="{{ description or (locales.pt.home.bio) }}">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/layout.css">
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem("gusto-lang");
+    var lang = saved || (navigator.language && navigator.language.toLowerCase().indexOf("en") === 0 ? "en" : "pt");
+    document.documentElement.setAttribute("data-lang", lang);
+    document.documentElement.setAttribute("lang", lang);
+  } catch (e) {
+    document.documentElement.setAttribute("data-lang", "pt");
+  }
+})();
+</script>
+</head>
+<body>
+{% include "header.njk" %}
+<main>
+{{ content | safe }}
+</main>
+{% include "footer.njk" %}
+<script src="/js/lang.js" defer></script>
+</body>
+</html>

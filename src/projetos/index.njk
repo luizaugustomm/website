@@ -1,0 +1,37 @@
+---
+layout: base.njk
+title: Projetos
+permalink: /projetos/
+---
+{% from "macros.njk" import sectionLabel %}
+
+<section class="container" style="padding: var(--s16) var(--s8);">
+  {{ sectionLabel('<span data-lang="pt">Projetos</span><span data-lang="en">Projects</span>') }}
+
+  <div class="projects-grid">
+    {% for proj in projects %}
+    {% set color = "#27538F" if proj.type == "research" else ("#E41010" if proj.type == "teaching" else "#25652B") %}
+    <a class="project-card" href="/projetos/{{ proj.slug }}/">
+      <div class="card">
+        <div class="project-card__bar" style="background:{{ color }};"></div>
+        <div class="img-placeholder" style="height:140px;">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--rule)" stroke-width="1.5" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18"/>
+            <circle cx="8.5" cy="8.5" r="1.5" fill="var(--rule)" stroke="none"/>
+            <path d="M3 15l5-5 4 4 3-3 6 6"/>
+          </svg>
+        </div>
+        <div class="project-card__body">
+          <div class="project-card__meta">
+            <span class="chip" style="background:{{ color }};">{% t "projects.type." + proj.type %}</span>
+            {% if proj.area %}<span class="chip-outline" style="border-color:{{ color }};color:{{ color }};">{% t "areas." + proj.area %}</span>{% endif %}
+            <span class="project-card__dates">{{ proj.startDate }}{% if proj.endDate %}–{{ proj.endDate }}{% else %}<span data-lang="pt">–presente</span><span data-lang="en">–present</span>{% endif %}</span>
+          </div>
+          <h3 class="project-card__title">{% bi proj.title.pt, proj.title.en %}</h3>
+          <p class="project-card__desc">{% bi proj.description.pt, proj.description.en %}</p>
+        </div>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</section>

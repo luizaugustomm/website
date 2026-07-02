@@ -1,0 +1,65 @@
+---
+layout: base.njk
+title: Pesquisa
+permalink: /pesquisa/
+---
+{% from "macros.njk" import sectionLabel, pubIcon, areaIcon %}
+
+<section class="container" style="padding: var(--s16) var(--s8);">
+  {{ sectionLabel('<span data-lang="pt">Áreas de Atuação</span><span data-lang="en">Research Areas</span>') }}
+
+  <div class="areas-grid">
+    {% for area in researchAreas %}
+    <div class="area-card">
+      <div class="area-card__icon">{{ areaIcon(area.id, 36) }}</div>
+      <h3 class="area-card__title">{% bi area.title.pt, area.title.en %}</h3>
+      <p class="area-card__desc">{% bi area.description.pt, area.description.en %}</p>
+      <div class="area-card__pubs">
+        {% for pid in area.pubs %}
+          {% for pub in publications %}
+            {% if pub.id == pid %}
+            <a class="area-card__pub-link" style="color:#27538F;border-bottom:1px solid #27538F;" href="#pub-{{ pub.id }}">{{ pub.title.split(':')[0] }}</a>
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  {{ sectionLabel('<span data-lang="pt">Publicações</span><span data-lang="en">Publications</span>') }}
+
+  <div class="pub-legend">
+    <span>{% t "research.legend" %}:</span>
+    <span class="pub-legend__item">{{ pubIcon("trophy") }} {% t "research.awardLabel" %}</span>
+    <span class="pub-legend__item">{{ pubIcon("star") }} {% t "research.impactLabel" %}</span>
+    <span class="pub-legend__item">{{ pubIcon("sprout") }} {% t "research.sproutLabel" %}</span>
+  </div>
+
+  <div class="pub-list">
+    {% for pub in publications | sort(true, false, "year") %}
+    <div class="pub-row" id="pub-{{ pub.id }}">
+      <div class="pub-row__bar" style="background:#27538F;"></div>
+      <div>
+        <div class="pub-row__head">
+          <h3 class="pub-row__title">{{ pub.title }}</h3>
+          <div class="pub-row__badges">
+            {{ pubIcon(pub.icon) }}
+            <span class="tag" style="border-color:#27538F;color:#27538F;">{% t "areas." + pub.area %}</span>
+          </div>
+        </div>
+        <div class="pub-row__meta">
+          <span class="pub-row__authors">{{ pub.authors }}</span>
+          {% if pub.url %}
+          <a class="pub-row__pdf" href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+          {% endif %}
+        </div>
+      </div>
+      <div class="pub-row__side">
+        <span class="tag tag-fill-accent">{{ pub.venue }}</span>
+        <span class="pub-row__year">{{ pub.year }}</span>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
