@@ -1,31 +1,63 @@
 [
   {
     "slug": "ods-relacoes-internacionais",
-    "title": { "pt": "Visualização dos ODS com Relações Internacionais", "en": "SDG Visualization with International Relations" },
+    "title": { "pt": "Atlas Imersivo da Governança Global", "en": "Immersive Atlas of Global Governance" },
     "type": "teaching",
-    "area": null,
-    "startDate": "2023",
+    "area": "visualization",
+    "startDate": "2026",
     "endDate": null,
     "description": {
-      "pt": "Projeto interdisciplinar com visualizações interativas dos ODS da ONU, desenvolvido com estudantes de Relações Internacionais da UFPE.",
-      "en": "Interdisciplinary project creating interactive visualizations of UN Sustainable Development Goals data, developed with students from International Relations at UFPE."
+      "pt": "Plataforma de visualização de dados em Realidade Virtual sobre governança global e os ODS, em parceria com o UNITAR, evoluindo de projetos anteriores de visualização com estudantes de Relações Internacionais da UFPE.",
+      "en": "A Virtual Reality data visualization platform on global governance and the SDGs, developed in partnership with UNITAR, evolving from earlier visualization projects with International Relations students at UFPE."
     },
-    "partners": ["Relações Internacionais, UFPE"],
-    "outputs": []
+    "partners": ["United Nations Institute for Training and Research (UNITAR)"],
+    "outputs": [],
+    "detail": {
+      "whatItIs": {
+        "pt": "Esse projeto nasceu de iniciativas anteriores de visualização de dados sobre os Objetivos do Desenvolvimento Sustentável (ODS), desenvolvidas com estudantes de Relações Internacionais da UFPE desde 2022. Agora, em parceria entre o Departamento de Ciência Política e o Centro de Informática, e com apoio do UNITAR (United Nations Institute for Training and Research), o projeto evolui para uma plataforma de Realidade Virtual que transforma o acervo histórico de resoluções da ONU em uma experiência imersiva, aproximando estudantes e o público em geral dos temas da governança global.",
+        "en": "This project grew out of earlier data visualization initiatives on the Sustainable Development Goals (SDGs), developed with International Relations students at UFPE since 2022. Now, in partnership between the Department of Political Science and the Center for Informatics, and with support from UNITAR (United Nations Institute for Training and Research), the project is evolving into a Virtual Reality platform that turns the UN's historical archive of resolutions into an immersive experience, bringing students and the general public closer to global governance issues."
+      },
+      "relatedProjects": []
+    }
   },
   {
-    "slug": "prefeitura-recife",
-    "title": { "pt": "Visualização de Dados com a Prefeitura do Recife", "en": "Data Visualization for Recife City Hall" },
+    "slug": "cad-extensao",
+    "title": { "pt": "Concepção de Artefatos Digitais com a Prefeitura do Recife", "en": "Digital Artifact Design with Recife City Hall" },
     "type": "extension",
     "area": null,
-    "startDate": "2024",
+    "startDate": "2026",
     "endDate": null,
     "description": {
-      "pt": "Projeto de extensão usando visualização de dados para apoiar servidores públicos a ler e comunicar dados da cidade para cidadãos. Conectado a uma disciplina de graduação.",
-      "en": "Extension project using data visualization to support public servants in reading and communicating city data to citizens. Connected to an undergraduate discipline."
+      "pt": "Disciplina de extensão do curso de Sistemas de Informação em cooperação com a Secretaria de Transformação Digital, Ciência e Tecnologia da Prefeitura do Recife, onde alunos prototipam soluções para desafios reais da administração pública.",
+      "en": "An extension course in the Information Systems program run in cooperation with Recife City Hall's Secretariat of Digital Transformation, Science and Technology, where students prototype solutions for real challenges facing public administration."
     },
-    "partners": ["Prefeitura do Recife", "Transparência Brasil / Tá de Pé"],
-    "outputs": []
+    "partners": ["Secretaria de Transformação Digital, Ciência e Tecnologia da Prefeitura do Recife"],
+    "outputs": [],
+    "detail": {
+      "whatItIs": {
+        "pt": "Coordeno esse projeto de extensão vinculado à disciplina de Concepção de Artefatos Digitais, no curso de Sistemas de Informação, em cooperação com a Secretaria de Transformação Digital, Ciência e Tecnologia da Prefeitura do Recife. Os alunos trabalham em equipes sobre problemas reais apresentados pela própria Prefeitura, usando o modelo do Duplo Diamante: descoberta, definição, ideação, prototipagem e testes com usuários.",
+        "en": "I coordinate this extension project linked to the Digital Artifact Design course, in the Information Systems program, in cooperation with Recife City Hall's Secretariat of Digital Transformation, Science and Technology. Students work in teams on real problems presented by the City Hall itself, using the Double Diamond model: discovery, definition, ideation, prototyping, and user testing."
+      },
+      "keyFindings": {
+        "pt": "O processo é iterativo: cada equipe recebe um Briefing de Oportunidade de uma secretaria municipal, e ao longo do semestre apresenta pitches pra validação direta com representantes da Prefeitura, que atuam como facilitadores. Isso aproxima os alunos de problemas reais da administração pública, e não de exercícios hipotéticos.",
+        "en": "The process is iterative: each team receives an Opportunity Briefing from a municipal secretariat, and throughout the semester presents pitches for direct validation with City Hall representatives, who act as facilitators. This brings students closer to real public administration problems, rather than hypothetical exercises."
+      },
+      "contributions": [
+        {
+          "pt": "Protótipos funcionais de artefatos digitais voltados a desafios reais da Prefeitura do Recife, testados com usuários potenciais.",
+          "en": "Functional prototypes of digital artifacts addressing real challenges faced by Recife City Hall, tested with potential users."
+        },
+        {
+          "pt": "Uma ponte contínua entre a universidade e a administração pública: protótipos bem-sucedidos podem avançar em disciplinas futuras, como Desenvolvimento de Software e Engenharia de Software, até uma possível integração com sistemas da Prefeitura.",
+          "en": "An ongoing bridge between the university and public administration: successful prototypes can advance through future courses, such as Software Development and Software Engineering, up to possible integration with City Hall systems."
+        }
+      ],
+      "relatedProjects": [],
+      "collaborationInterest": {
+        "pt": "Tenho interesse em expandir essa colaboração para outras prefeituras e ONGs. O que importa aqui não é a instituição específica, mas colocar os alunos em contato com problemas reais e fazer com que produzam tecnologia com impacto social de verdade.",
+        "en": "I'm interested in expanding this collaboration to other city halls and NGOs. What matters here is not the specific institution, but putting students in contact with real problems and having them produce technology with genuine social impact."
+      }
+    }
   },
   {
     "slug": "suppra",
@@ -78,6 +110,7 @@
   {
     "slug": "grand-challenges-vis-education",
     "title": { "pt": "Grandes Desafios em Educação em Visualização", "en": "Grand Challenges in Visualization Education" },
+    "image": "/images/projects/grand-challenges-vis-education-teaser.png",
     "type": "research",
     "area": "data-literacy",
     "startDate": "2022",
@@ -86,9 +119,298 @@
       "pt": "Esforço coletivo para identificar e estruturar os problemas abertos mais urgentes no ensino de visualização de dados. Originado no Dagstuhl Seminar 2022.",
       "en": "Community effort identifying and structuring the most pressing open problems in teaching data visualization across educational levels. Originated at Dagstuhl Seminar 2022."
     },
-    "partners": ["Dagstuhl Seminar 2022"],
+    "partners": [
+      "University of St Andrews",
+      "University of Utah",
+      "Northwestern University",
+      "University of Illinois Urbana-Champaign",
+      "Monash University",
+      { "pt": "e outras instituições representadas pelos 21 autores do artigo.", "en": "and other institutions represented by the paper's 21 authors." }
+    ],
     "outputs": [
       { "label": "IEEE TVCG 2023", "url": "https://doi.org/10.1109/TVCG.2023.3327378" }
-    ]
+    ],
+    "detail": {
+      "whatItIs": {
+        "pt": "Esse projeto nasceu da constatação de que a educação em visualização vinha crescendo rapidamente, mas a comunidade ainda não possuía uma visão compartilhada sobre seus principais desafios. Em vez de propor um novo currículo ou uma metodologia específica de ensino, o objetivo foi reunir pesquisadores experientes para construir uma agenda internacional de pesquisa capaz de orientar o futuro da área. Participei de uma colaboração internacional com 21 pesquisadores de diferentes países para identificar os problemas mais importantes enfrentados por quem ensina, pesquisa e aprende visualização, consolidando anos de experiência da comunidade em um único documento.",
+        "en": "This project grew out of the realization that visualization education was expanding rapidly, yet the community still lacked a shared view of its main challenges. Rather than proposing a new curriculum or a specific teaching methodology, the goal was to bring together experienced researchers to build an international research agenda capable of guiding the field's future. I took part in an international collaboration with 21 researchers from different countries to identify the most pressing problems faced by those who teach, research, and learn visualization, consolidating years of community experience into a single document."
+      },
+      "keyFindings": {
+        "pt": "As discussões mostraram que os desafios da educação em visualização vão muito além do desenvolvimento de materiais didáticos: eles envolvem questões de diversidade, inclusão, avaliação da aprendizagem, formação de professores, evolução tecnológica, motivação dos estudantes e construção da própria comunidade científica. O trabalho resultou na organização desses desafios em 7 grandes temas, 19 desafios de pesquisa e 43 questões abertas de pesquisa. Mais do que listar problemas, o projeto propõe uma agenda estruturada para orientar futuras pesquisas e fortalecer a educação em visualização como área científica.",
+        "en": "The discussions showed that the challenges of visualization education go far beyond developing teaching materials: they involve questions of diversity, inclusion, learning assessment, teacher training, technological change, student motivation, and the construction of the scientific community itself. The work resulted in organizing these challenges into 7 major themes, 19 research challenges, and 43 open research questions. Rather than simply listing problems, the project proposes a structured agenda to guide future research and strengthen visualization education as a scientific field."
+      },
+      "contributions": [
+        {
+          "pt": "Construção de uma agenda internacional de pesquisa para educação em visualização, sintetizando os principais desafios enfrentados pela comunidade.",
+          "en": "Building an international research agenda for visualization education, synthesizing the main challenges faced by the community."
+        },
+        {
+          "pt": "Organização dos desafios em sete temas interligados, permitindo compreender como aspectos pedagógicos, sociais, tecnológicos e institucionais influenciam o ensino de visualização.",
+          "en": "Organizing the challenges into seven interconnected themes, making it possible to understand how pedagogical, social, technological, and institutional aspects influence visualization teaching."
+        },
+        {
+          "pt": "Formulação de 43 questões abertas de pesquisa que servem como ponto de partida para novos projetos, currículos, iniciativas educacionais e colaborações internacionais.",
+          "en": "Formulating 43 open research questions that serve as a starting point for new projects, curricula, educational initiatives, and international collaborations."
+        },
+        {
+          "pt": "Proposição de cinco chamadas para ação voltadas ao fortalecimento da comunidade: Diversidade e Inclusão, Comunidade, Pesquisa, Agilidade e Responsabilidade.",
+          "en": "Proposing five calls to action aimed at strengthening the community: Diversity and Inclusion, Community, Research, Agility, and Responsibility."
+        }
+      ],
+      "relatedProjects": [],
+      "collaborationInterest": {
+        "pt": "Tenho interesse em colaborar em pesquisas sobre letramento em dados e letramento em visualização, especialmente aquelas voltadas para públicos não especialistas. Isso inclui investigações sobre como diferentes pessoas interpretam, aprendem, produzem e utilizam visualizações em contextos como educação, jornalismo, participação cidadã, tomada de decisão e comunicação pública.",
+        "en": "I'm interested in collaborating on research about data literacy and visualization literacy, especially work aimed at non-expert audiences. This includes investigating how different people interpret, learn, produce, and use visualizations in contexts such as education, journalism, civic participation, decision-making, and public communication."
+      }
+    }
+  },
+  {
+    "slug": "psvs",
+    "title": { "pt": "PSVS: Seminário de Visualização e Sustentabilidade", "en": "PSVS: Seminar on Visualization and Sustainability" },
+    "image": "/images/projects/psvs-teaser.png",
+    "type": "extension",
+    "area": "sustainable-hci",
+    "startDate": "2024",
+    "endDate": "2024",
+    "description": {
+      "pt": "Iniciativa internacional de construção de comunidade nas interseções entre Visualização, IHC e Sustentabilidade. Primeira edição, PSVS24, em outubro de 2024 no CIn-UFPE, Recife.",
+      "en": "International community-building initiative at the intersections of Visualization, HCI, and Sustainability. First edition, PSVS24, in October 2024 at CIn-UFPE, Recife."
+    },
+    "partners": ["King's College London", "Munster Technological University", "Instituto Federal de Pernambuco", "Universidade Federal Rural de Pernambuco", "Porto Digital"],
+    "outputs": [
+      { "label": "Site do PSVS24", "url": "https://psvs.cin.ufpe.br" },
+      { "label": "EcoChat Probe: How Energy Feedback Shapes End Users' Interpretations of Everyday Generative AI Use. ACM FAccT 2026.", "url": "https://doi.org/10.1145/3805689.3812368" }
+    ],
+    "detail": {
+      "whatItIs": {
+        "pt": "O PSVS nasceu de uma pergunta que me perseguia: por que a comunidade de Visualização discute tão pouco sustentabilidade, e por que quem discute sustentabilidade raramente fala de visualização? Cofundei o Pernambuco Seminar on Visualization and Sustainability pra abrir esse espaço. A primeira edição, PSVS24, aconteceu em outubro de 2024 em Recife, em formato híbrido, sediada no CIn-UFPE, reunindo pesquisadores, estudantes, indústria, gestores públicos e sociedade civil.",
+        "en": "PSVS grew out of a question that stuck with me: why does the Visualization community discuss sustainability so little, and why do people working on sustainability rarely talk about visualization? I cofounded the Pernambuco Seminar on Visualization and Sustainability to open up that space. The first edition, PSVS24, took place in October 2024 in Recife, in hybrid format, hosted at CIn-UFPE, bringing together researchers, students, industry, public administrators, and civil society."
+      },
+      "keyFindings": {
+        "pt": "Organizar o PSVS deixou claro que essa demanda é real. Pesquisadores de Visualização, IHC, Design, Ciência de Dados e Sustentabilidade enfrentam desafios parecidos, mas raramente têm espaço pra conversar entre si. E construir uma comunidade internacional depende tanto de qualidade científica quanto de criar oportunidade de fato pra colaboração e formação de novos pesquisadores, especialmente vindos do Sul Global.",
+        "en": "Organizing PSVS made it clear that this demand is real. Researchers in Visualization, HCI, Design, Data Science, and Sustainability face similar challenges but rarely have space to talk to one another. And building an international community depends as much on scientific quality as on creating real opportunities for collaboration and training new researchers, especially those coming from the Global South."
+      },
+      "contributions": [
+        {
+          "pt": "Como General Chair, ao lado de Nivan Ferreira, concebi e organizei a primeira edição internacional do seminário: palestras, workshops e painéis reunindo participantes do Brasil e do exterior.",
+          "en": "As General Chair, together with Nivan Ferreira, I conceived and organized the seminar's first international edition: talks, workshops, and panels bringing together participants from Brazil and abroad."
+        },
+        {
+          "pt": "O PSVS fortaleceu a comunidade brasileira de pesquisa em Visualização para Sustentabilidade e abriu conexões novas entre universidades, indústria, governo e sociedade civil, incluindo colaborações que já geraram novos projetos.",
+          "en": "PSVS strengthened the Brazilian research community in Visualization for Sustainability and opened new connections between universities, industry, government, and civil society, including collaborations that have already generated new projects."
+        }
+      ],
+      "relatedProjects": ["ecochat"],
+      "collaborationInterest": {
+        "pt": "Tenho interesse em colaborar com pesquisadores, instituições e organizações que atuem nas interseções entre Visualização, Interação Humano-Computador e Sustentabilidade. Em especial, busco parcerias voltadas para construção de comunidades científicas, organização de eventos, redes internacionais de pesquisa e iniciativas que investiguem como visualizações e interfaces podem contribuir para desafios socioambientais.",
+        "en": "I'm interested in collaborating with researchers, institutions, and organizations working at the intersections of Visualization, Human-Computer Interaction, and Sustainability. In particular, I'm looking for partnerships focused on building scientific communities, organizing events, international research networks, and initiatives investigating how visualizations and interfaces can contribute to socio-environmental challenges."
+      }
+    }
+  },
+  {
+    "slug": "anthropographics",
+    "title": { "pt": "Antropográficos", "en": "Anthropographics" },
+    "image": "/images/projects/anthropographics-teaser.png",
+    "type": "research",
+    "area": "visualization",
+    "startDate": "2017",
+    "endDate": "2022",
+    "description": {
+      "pt": "Investigação de como visualizações de dados podem representar pessoas e experiências vividas, e como isso influencia a comunicação de temas sociais.",
+      "en": "Investigation of how data visualizations can represent people and lived experiences, and how this shapes the communication of social issues."
+    },
+    "partners": ["Inria"],
+    "outputs": [
+      { "label": "Showing Data About People: A Design Space of Anthropographics", "url": "https://doi.org/10.1109/TVCG.2020.3023013" },
+      { "label": "Can Anthropographics Promote Prosociality? A Review and Large-Sample Study", "url": "https://doi.org/10.1145/3411764.3445637" },
+      { "label": "Exploring How Visualization Design and Situatedness Evoke Compassion in the Wild", "url": "https://doi.org/10.1111/cgf.14553" }
+    ],
+    "detail": {
+      "recognition": {
+        "icon": "sprout",
+        "pt": "Publicação de referência na área: Showing Data About People: A Design Space of Anthropographics.",
+        "en": "Landmark publication in the field: Showing Data About People: A Design Space of Anthropographics."
+      },
+      "whatItIs": {
+        "pt": "Antropográficos nasceu de uma observação simples: gráficos convencionais transformam pessoas em estatísticas agregadas, e isso pode dificultar a conexão com as experiências humanas por trás dos dados. Eu queria entender o que realmente caracteriza uma visualização que representa pessoas, e se esse tipo de representação muda como as pessoas reagem a temas sociais.",
+        "en": "Anthropographics grew out of a simple observation: conventional charts turn people into aggregate statistics, which can make it harder to connect with the human experiences behind the data. I wanted to understand what actually characterizes a visualization that represents people, and whether this kind of representation changes how people respond to social issues."
+      },
+      "keyFindings": {
+        "pt": "Meus experimentos em larga escala mostraram que antropográficos podem sim influenciar prosocialidade, mas os efeitos são modestos e dependem de circunstância. O que ficou mais evidente foi que o contexto importa tanto quanto o design: um estudo de campo mostrou que o engajamento compassivo muda de acordo com onde e como a visualização é experienciada, não só com sua forma.",
+        "en": "My large-sample experiments showed that anthropographics can indeed influence prosociality, but the effects are modest and depend on circumstance. What stood out most was that context matters as much as design: a field study showed that compassionate engagement changes depending on where and how a visualization is experienced, not just its form."
+      },
+      "contributions": [
+        {
+          "pt": "Um espaço de design de antropográficos, construído a partir da análise de 105 exemplos reais, com sete dimensões que dão vocabulário pra discutir esse tipo de visualização.",
+          "en": "A design space of anthropographics, built from the analysis of 105 real-world examples, with seven dimensions that provide vocabulary for discussing this type of visualization."
+        },
+        {
+          "pt": "Evidência empírica sobre os efeitos de antropográficos na prosocialidade, através de duas revisões e estudos experimentais de larga escala.",
+          "en": "Empirical evidence on the effects of anthropographics on prosociality, through two reviews and large-sample experimental studies."
+        },
+        {
+          "pt": "Um estudo de campo investigando como design e situatedness influenciam respostas compassivas em contextos reais, fora do laboratório.",
+          "en": "A field study investigating how design and situatedness influence compassionate responses in real-world contexts, outside the lab."
+        }
+      ],
+      "relatedProjects": []
+    }
+  },
+  {
+    "slug": "ml-ecofeedback",
+    "title": { "pt": "Análise Crítica de Ferramentas de Eco-feedback em Machine Learning", "en": "A Critical Analysis of Eco-feedback Tools in Machine Learning" },
+    "image": "/images/projects/ml-ecofeedback-teaser.png",
+    "type": "research",
+    "area": "sustainable-hci",
+    "startDate": "2024",
+    "endDate": "2025",
+    "description": {
+      "pt": "Análise crítica de ferramentas de eco-feedback para machine learning sob a ótica de Sustainable HCI, questionando premissas de design em vez de avaliar precisão numérica.",
+      "en": "A critical analysis of eco-feedback tools for machine learning through the lens of Sustainable HCI, questioning design assumptions rather than evaluating numerical accuracy."
+    },
+    "partners": ["King's College London"],
+    "outputs": [
+      { "label": "A Critical Analysis of Machine Learning Eco-feedback Tools through the Lens of Sustainable HCI", "url": "https://doi.org/10.1145/3706598.3713198" }
+    ],
+    "detail": {
+      "whatItIs": {
+        "pt": "Ferramentas de eco-feedback para machine learning estão surgindo em todo lugar pra estimar consumo de energia e emissões de carbono de modelos. Mas quase ninguém questiona as premissas por trás do design dessas ferramentas. Colaborei nessa investigação pra entender como elas realmente enquadram sustentabilidade, que tipo de ação elas incentivam, e que perspectivas elas deixam de fora.",
+        "en": "Eco-feedback tools for machine learning are popping up everywhere to estimate models' energy consumption and carbon emissions. But almost no one questions the assumptions behind these tools' design. I collaborated on this investigation to understand how they actually frame sustainability, what kind of action they encourage, and what perspectives they leave out."
+      },
+      "keyFindings": {
+        "pt": "Analisamos essas ferramentas sob a ótica de Sustainable HCI e encontramos um padrão preocupante: elas priorizam eficiência em vez de sustentabilidade no sentido mais amplo, focam em mudar comportamento individual e ignoram práticas coletivas e organizacionais, e quase nunca envolvem processos de design participativo com as partes interessadas.",
+        "en": "We analyzed these tools through the lens of Sustainable HCI and found a concerning pattern: they prioritize efficiency over sustainability in the broader sense, focus on changing individual behavior while ignoring collective and organizational practices, and almost never involve participatory design processes with stakeholders."
+      },
+      "contributions": [
+        {
+          "pt": "Um mapeamento crítico das limitações das ferramentas atuais de eco-feedback em machine learning, olhando pra informação comunicada, forma de apresentação e processo de design por trás delas.",
+          "en": "A critical mapping of the limitations of current machine learning eco-feedback tools, looking at the information they communicate, how it is presented, and the design process behind them."
+        },
+        {
+          "pt": "Diretrizes pra próxima geração dessas ferramentas: mais rematerialização da infraestrutura de IA e seu impacto ambiental, design participativo, práticas de sustentabilidade colaborativas em vez de só individuais, e princípios de suficiência ao lado de eficiência.",
+          "en": "Guidelines for the next generation of these tools: greater rematerialization of AI infrastructure and its environmental impact, participatory design, collaborative rather than purely individual sustainability practices, and principles of sufficiency alongside efficiency."
+        }
+      ],
+      "relatedProjects": ["ecochat"],
+      "collaborationInterest": {
+        "pt": "Quero continuar explorando formas de criar tecnologias mais ambientalmente responsáveis, não para dar eco-feedback por si só, mas para empoderar as pessoas a tomarem melhores decisões sobre os impactos da tecnologia.",
+        "en": "I want to keep exploring ways to create more environmentally responsible technologies, not for the sake of eco-feedback itself, but to empower people to make better decisions about technology's impacts."
+      }
+    }
+  },
+  {
+    "slug": "ecochat",
+    "title": { "pt": "EcoChat: Eco-feedback em IA Generativa", "en": "EcoChat: Eco-feedback in Generative AI" },
+    "image": "/images/projects/ecochat-teaser.png",
+    "type": "research",
+    "area": "sustainable-hci",
+    "startDate": "2024",
+    "endDate": "2026",
+    "description": {
+      "pt": "Extensão de Chrome que mostra estimativas de energia e carbono direto na interface do ChatGPT, criada para estudar como usuários interpretam feedback de sustentabilidade em IA generativa.",
+      "en": "A Chrome extension that shows energy and carbon estimates directly in the ChatGPT interface, created to study how users interpret sustainability feedback in generative AI."
+    },
+    "partners": ["L'École de Design Nantes Atlantique", "King's College London"],
+    "outputs": [
+      { "label": "EcoChat Probe: How Energy Feedback Shapes End Users' Interpretations of Everyday Generative AI Use (ACM FAccT 2026)", "url": "https://doi.org/10.1145/3805689.3812368" }
+    ],
+    "detail": {
+      "whatItIs": {
+        "pt": "Coordenei a parte brasileira desse projeto, enquanto Georgia Panagiotidou coordenava do lado do Reino Unido. Construímos o EcoChat, uma extensão de Chrome que mostra estimativas de consumo de energia e emissões de carbono direto na interface do ChatGPT, pra entender como as pessoas realmente interpretam esse tipo de informação no uso cotidiano de IA generativa.",
+        "en": "I coordinated the Brazilian side of this project, while Georgia Panagiotidou coordinated the UK side. We built EcoChat, a Chrome extension that shows energy consumption and carbon emission estimates directly in the ChatGPT interface, to understand how people actually interpret this kind of information during everyday generative AI use."
+      },
+      "keyFindings": {
+        "pt": "Rodamos um estudo de quatro semanas com 52 participantes e 18 entrevistas. O uso das pessoas praticamente não mudou só por ver os números, mas isso não significa que o eco-feedback não teve efeito: ele fez as pessoas pensarem sobre o impacto ambiental da IA generativa e questionarem se determinado uso 'valia a pena' o custo ambiental estimado. Também ficou claro que números crus de energia e carbono são difíceis de reter e interpretar sozinhos, sem referências de comparação.",
+        "en": "We ran a four-week study with 52 participants and 18 interviews. People's usage barely changed just from seeing the numbers, but that does not mean the eco-feedback had no effect: it made people think about generative AI's environmental impact and question whether a given use was 'worth' its estimated environmental cost. It also became clear that raw energy and carbon numbers are hard to retain and interpret on their own, without comparison references."
+      },
+      "contributions": [
+        {
+          "pt": "O EcoChat, uma extensão de Chrome funcionando como technology probe, testada em uso real e não só em laboratório.",
+          "en": "EcoChat, a Chrome extension functioning as a technology probe, tested in real-world use rather than just in the lab."
+        },
+        {
+          "pt": "Evidência empírica sobre como usuários finais interpretam feedback de sustentabilidade durante uso cotidiano de IA generativa, incluindo o conceito de 'uso razoável' como lente interpretativa.",
+          "en": "Empirical evidence on how end users interpret sustainability feedback during everyday generative AI use, including the concept of 'reasonable use' as an interpretive lens."
+        },
+        {
+          "pt": "Diretrizes para futuras interfaces de IA sustentável: comunicar incerteza nas estimativas, contextualizar os números, oferecer pontos de referência significativos, e não colocar a responsabilidade ambiental só no usuário individual.",
+          "en": "Guidelines for future sustainable AI interfaces: communicate uncertainty in the estimates, contextualize the numbers, offer meaningful reference points, and avoid placing environmental responsibility solely on the individual user."
+        }
+      ],
+      "relatedProjects": ["ml-ecofeedback"],
+      "collaborationInterest": {
+        "pt": "Quero entender como pensar tecnologias que apoiem decisões mais conscientes sobre impactos ambientais, não simplesmente mostrando números, mas contextualizando essa informação de forma que ela realmente signifique algo pra quem a recebe. É por isso que venho me interessando cada vez mais por quem está na linha de frente da divulgação científica e jornalística: são essas pessoas que podem tornar os dados de consumo de IA menos opacos pro público em geral. Se você trabalha com Sustainable HCI ou é um profissional que tem uma dor relacionada a esse tema, vamos conversar!",
+        "en": "I want to understand how to design technologies that support more conscious decisions about environmental impacts, not simply by showing numbers, but by contextualizing that information so it actually means something to the person receiving it. That is why I have become increasingly interested in people working on the front lines of science and journalism communication: they are the ones who can make AI consumption data less opaque to the general public. If you work in Sustainable HCI or are a professional who has a pain point related to this topic, let's talk!"
+      }
+    }
+  },
+  {
+    "slug": "data-journalism-maps",
+    "title": { "pt": "Design de Mapas para Jornalismo de Dados", "en": "Map Design for Data Journalism" },
+    "image": "/images/projects/data-journalism-maps-teaser.png",
+    "type": "research",
+    "area": "visualization",
+    "startDate": "2024",
+    "endDate": null,
+    "description": {
+      "pt": "Doutorado investigando como jornalistas de dados projetam mapas nas redações, propondo um design space para apoiar pesquisa e prática de narrativas cartográficas.",
+      "en": "PhD research investigating how data journalists design maps in newsrooms, proposing a design space to support research and practice in cartographic storytelling."
+    },
+    "partners": [],
+    "outputs": [
+      { "label": "How do Data Journalists Design Maps to Tell Stories? (IEEE TVCG)", "url": "https://doi.org/10.1109/TVCG.2025.3633911" }
+    ],
+    "detail": {
+      "whatItIs": {
+        "pt": "Sou coorientador desse doutorado do Arlindo Gomes, orientado principalmente pelo Nivan Ferreira. O projeto investiga como mapas são de fato projetados nas redações de jornalismo de dados, não só como deveriam ser, buscando entender as práticas reais por trás das narrativas cartográficas que vemos publicadas.",
+        "en": "I am co-advisor on Arlindo Gomes's PhD, primarily advised by Nivan Ferreira. The project investigates how maps are actually designed in data journalism newsrooms, not just how they should be, seeking to understand the real practices behind the cartographic narratives we see published."
+      },
+      "keyFindings": {
+        "pt": "Analisamos 462 mapas publicados por cinco organizações de jornalismo de dados ao longo de três meses, complementando com entrevistas com jornalistas de dados. Isso revelou padrões de construção, recursos narrativos e visuais recorrentes, além dos desafios reais que jornalistas enfrentam ao equilibrar clareza narrativa, precisão cartográfica e tempo de produção nas redações.",
+        "en": "We analyzed 462 maps published by five data journalism organizations over three months, complemented by interviews with data journalists. This revealed recurring construction patterns and narrative and visual resources, as well as the real challenges journalists face in balancing narrative clarity, cartographic accuracy, and production time in newsrooms."
+      },
+      "contributions": [
+        {
+          "pt": "Um design space para mapas jornalísticos, organizando as características observadas em oito dimensões que descrevem tanto a reportagem quanto a visualização cartográfica em si.",
+          "en": "A design space for journalistic maps, organizing the observed characteristics into eight dimensions that describe both the reporting and the cartographic visualization itself."
+        },
+        {
+          "pt": "Uma caracterização empírica de práticas profissionais de design de mapas, aproximando pesquisa em visualização e prática editorial.",
+          "en": "An empirical characterization of professional map design practices, bringing visualization research closer to editorial practice."
+        }
+      ],
+      "relatedProjects": [],
+      "collaborationInterest": {
+        "pt": "Tenho interesse em colaborar com jornalistas de dados que queiram explorar novas formas de contar histórias através de mapas. Se você trabalha em redação e enfrenta esse tipo de desafio no dia a dia, ou tem curiosidade sobre como pesquisa acadêmica pode apoiar esse processo, vamos conversar.",
+        "en": "I'm interested in collaborating with data journalists who want to explore new ways of telling stories through maps. If you work in a newsroom and face this kind of challenge day to day, or are curious about how academic research can support this process, let's talk."
+      }
+    }
+  },
+  {
+    "slug": "letramento-dados-fundamental-1",
+    "title": { "pt": "Fisicalização e Letramento em Dados na Infância", "en": "Physicalization and Data Literacy in Childhood" },
+    "type": "research",
+    "area": "data-literacy",
+    "startDate": "2025",
+    "endDate": null,
+    "description": {
+      "pt": "Pesquisa sobre como crianças do Ensino Fundamental I se relacionam com dados por meio de atividades de fisicalização, usando materiais simples do cotidiano.",
+      "en": "Research on how elementary school children relate to data through physicalization activities, using simple everyday materials."
+    },
+    "partners": [],
+    "outputs": [
+      { "label": "Artigo submetido à IHC 2026 (em avaliação)", "url": "#" }
+    ],
+    "detail": {
+      "whatItIs": {
+        "pt": "Oriento esse projeto, que investiga como crianças do Ensino Fundamental I se relacionam com dados por meio de atividades de fisicalização, materializando informações do próprio cotidiano com materiais simples e recicláveis. A pesquisa foi realizada com turmas do 2º ao 4º ano de uma escola parceira, ao longo de encontros pensados para dar autonomia às crianças na escolha dos temas e das formas de representação.",
+        "en": "I advise this project, which investigates how elementary school children relate to data through physicalization activities, materializing information from their own everyday lives with simple, recyclable materials. The research was conducted with 2nd to 4th grade classes at a partner school, through sessions designed to give children autonomy in choosing topics and forms of representation."
+      },
+      "relatedProjects": ["grand-challenges-vis-education"],
+      "collaborationInterest": {
+        "pt": "Tenho interesse em colaborar com escolas da rede pública e privada para explorar o entendimento de crianças no processo de letramento em dados.",
+        "en": "I'm interested in collaborating with public and private schools to explore children's understanding in the data literacy process."
+      }
+    }
   }
 ]

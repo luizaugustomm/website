@@ -19,7 +19,7 @@ permalink: /projetos/
       <div class="project-card__meta">
         <span class="chip" style="background:{{ color }};">{% t "projects.type." + proj.type %}</span>
         {% if proj.area %}<span class="chip-outline" style="border-color:{{ color }};color:{{ color }};">{% t "areas." + proj.area %}</span>{% endif %}
-        <span class="project-card__dates">{{ proj.startDate }}{% if proj.endDate %}–{{ proj.endDate }}{% else %}<span data-lang="pt">–presente</span><span data-lang="en">–present</span>{% endif %}</span>
+        <span class="project-card__dates">{{ proj.startDate }}{% if proj.endDate and proj.endDate != proj.startDate %}–{{ proj.endDate }}{% elif not proj.endDate %}<span data-lang="pt">–presente</span><span data-lang="en">–present</span>{% endif %}</span>
       </div>
       <h3 class="project-card__title">{% bi proj.title.pt, proj.title.en %}</h3>
       <p class="project-card__desc">{% bi proj.description.pt, proj.description.en %}</p>
@@ -37,6 +37,7 @@ permalink: /projetos/
     {% set _ = ongoing.push(proj) %}
   {% endif %}
 {% endfor %}
+{% set past = past | sort(true, false, "endDate") %}
 
 <section class="container" style="padding: var(--s16) var(--s8);">
   {% if ongoing.length %}
