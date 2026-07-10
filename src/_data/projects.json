@@ -89,6 +89,39 @@
     "partners": ["Dagstuhl Seminar 2022"],
     "outputs": [
       { "label": "IEEE TVCG 2023", "url": "https://doi.org/10.1109/TVCG.2023.3327378" }
-    ]
+    ],
+    "detail": {
+      "whatItIs": {
+        "pt": "Esse projeto nasceu da constatação de que a educação em visualização vinha crescendo rapidamente, mas a comunidade ainda não possuía uma visão compartilhada sobre seus principais desafios. Em vez de propor um novo currículo ou uma metodologia específica de ensino, o objetivo foi reunir pesquisadores experientes para construir uma agenda internacional de pesquisa capaz de orientar o futuro da área. Participei de uma colaboração internacional com 21 pesquisadores de diferentes países para identificar os problemas mais importantes enfrentados por quem ensina, pesquisa e aprende visualização, consolidando anos de experiência da comunidade em um único documento.",
+        "en": "This project grew out of the realization that visualization education was expanding rapidly, yet the community still lacked a shared view of its main challenges. Rather than proposing a new curriculum or a specific teaching methodology, the goal was to bring together experienced researchers to build an international research agenda capable of guiding the field's future. I took part in an international collaboration with 21 researchers from different countries to identify the most pressing problems faced by those who teach, research, and learn visualization, consolidating years of community experience into a single document."
+      },
+      "keyFindings": {
+        "pt": "As discussões mostraram que os desafios da educação em visualização vão muito além do desenvolvimento de materiais didáticos: eles envolvem questões de diversidade, inclusão, avaliação da aprendizagem, formação de professores, evolução tecnológica, motivação dos estudantes e construção da própria comunidade científica. O trabalho resultou na organização desses desafios em 7 grandes temas, 19 desafios de pesquisa e 43 questões abertas de pesquisa. Mais do que listar problemas, o projeto propõe uma agenda estruturada para orientar futuras pesquisas e fortalecer a educação em visualização como área científica.",
+        "en": "The discussions showed that the challenges of visualization education go far beyond developing teaching materials: they involve questions of diversity, inclusion, learning assessment, teacher training, technological change, student motivation, and the construction of the scientific community itself. The work resulted in organizing these challenges into 7 major themes, 19 research challenges, and 43 open research questions. Rather than simply listing problems, the project proposes a structured agenda to guide future research and strengthen visualization education as a scientific field."
+      },
+      "contributions": [
+        {
+          "pt": "Construção de uma agenda internacional de pesquisa para educação em visualização, sintetizando os principais desafios enfrentados pela comunidade.",
+          "en": "Building an international research agenda for visualization education, synthesizing the main challenges faced by the community."
+        },
+        {
+          "pt": "Organização dos desafios em sete temas interligados, permitindo compreender como aspectos pedagógicos, sociais, tecnológicos e institucionais influenciam o ensino de visualização.",
+          "en": "Organizing the challenges into seven interconnected themes, making it possible to understand how pedagogical, social, technological, and institutional aspects influence visualization teaching."
+        },
+        {
+          "pt": "Formulação de 43 questões abertas de pesquisa que servem como ponto de partida para novos projetos, currículos, iniciativas educacionais e colaborações internacionais.",
+          "en": "Formulating 43 open research questions that serve as a starting point for new projects, curricula, educational initiatives, and international collaborations."
+        },
+        {
+          "pt": "Proposição de cinco chamadas para ação voltadas ao fortalecimento da comunidade: Diversidade e Inclusão, Comunidade, Pesquisa, Agilidade e Responsabilidade.",
+          "en": "Proposing five calls to action aimed at strengthening the community: Diversity and Inclusion, Community, Research, Agility, and Responsibility."
+        }
+      ],
+      "relatedProjects": [],
+      "collaborationInterest": {
+        "pt": "Tenho interesse em colaborar em pesquisas sobre letramento em dados e letramento em visualização, especialmente aquelas voltadas para públicos não especialistas. Isso inclui investigações sobre como diferentes pessoas interpretam, aprendem, produzem e utilizam visualizações em contextos como educação, jornalismo, participação cidadã, tomada de decisão e comunicação pública.",
+        "en": "I'm interested in collaborating on research about data literacy and visualization literacy, especially work aimed at non-expert audiences. This includes investigating how different people interpret, learn, produce, and use visualizations in contexts such as education, journalism, civic participation, decision-making, and public communication."
+      }
+    }
   }
 ]
