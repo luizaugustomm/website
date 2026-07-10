@@ -3,17 +3,17 @@
     "home": "Início",
     "pesquisa": "Pesquisa",
     "projetos": "Projetos",
-    "oportunidades": "Oportunidades"
+    "oportunidades": "Oportunidades",
+    "contato": "Contato"
   },
   "subtitle": "Professor Adjunto · CIn-UFPE · VIXE Lab",
   "home": {
-    "eyebrow": "CIn-UFPE · VIXE Lab",
     "name": "Luiz Augusto Morais",
     "akaLabel": "a.k.a. Gusto",
-    "bio": "Sou professor adjunto no CIn-UFPE e líder do time de pesquisa VIXE. Minha pesquisa se divide em três áreas: Letramento em Dados, IHC Sustentável e Visualização para Comunicação. Trabalho com jornalistas, servidores públicos e comunidades para projetar e avaliar tecnologia que realmente serve às pessoas.",
+    "goLabel": "Ir",
+    "bio": "Sou professor adjunto no <a class=\"inline-link\" href=\"https://cin.ufpe.br\" target=\"_blank\" rel=\"noopener noreferrer\">CIn-UFPE</a> e líder do time de pesquisa <a class=\"inline-link\" href=\"https://vixe.cin.ufpe.br\" target=\"_blank\" rel=\"noopener noreferrer\">VIXE</a>. Minha pesquisa se divide em três áreas: Letramento em Dados, IHC Sustentável e Visualização para Comunicação. Trabalho com jornalistas, servidores públicos e comunidades para projetar e avaliar tecnologia que empodere as pessoas, sem ignorar seu impacto social e ambiental.",
     "email": "gusto [at] cin [dot] ufpe [dot] br",
     "phone": "+55 81 2126 8430, ramal 4369",
-    "address": "C122, Centro de Informática (CIn), UFPE<br>Av. Jorn. Aníbal Fernandes, s/n, Recife, Brasil",
     "ctaBlurbs": {
       "pesquisa": "Letramento em dados, IHC sustentável e visualização para comunicação.",
       "projetos": "Projetos de ensino, pesquisa e extensão com impacto comprovado.",
@@ -26,13 +26,22 @@
     "legend": "Legenda",
     "awardLabel": "Prêmio formal",
     "impactLabel": "Alto impacto",
-    "sproutLabel": "Artigo fundador de agenda"
+    "sproutLabel": "Artigo fundador de agenda",
+    "loadMore": "Carregar mais"
   },
   "projects": {
     "title": "Projetos",
+    "ongoingTitle": "Projetos em Andamento",
+    "pastTitle": "Projetos Anteriores",
     "backLink": "← Projetos",
     "partners": "Parceiros",
     "outputs": "Coisas geradas",
+    "whatItIs": "O que é",
+    "keyFindings": "O que descobrimos",
+    "contributions": "Contribuições",
+    "collaborationInterest": "Interesse em colaboração",
+    "collabCta": "Fale comigo",
+    "relatedProjects": "Projetos relacionados",
     "notFound": "Projeto não encontrado.",
     "type": {
       "research": "Pesquisa",
@@ -43,17 +52,31 @@
   "areas": {
     "data-literacy": "Letramento em Dados",
     "sustainable-hci": "IHC Sustentável",
-    "visualization": "Visualização para Comunicação"
+    "visualization": "Visualização para Comunicação",
+    "other": "Outro"
   },
   "opportunities": {
     "openPositionsTitle": "Vagas Abertas",
     "noVacancies": "Não há vagas abertas no momento.",
     "seeBelow": "Consulte a seção \"Trabalhe Comigo\" abaixo.",
     "workWithMeTitle": "Trabalhe Comigo",
-    "howIWorkTitle": "Como Trabalho"
+    "howIWorkTitle": "Como Trabalho",
+    "contactCta": "Fale Comigo"
   },
   "footer": {
     "org": "Centro de Informática · UFPE · Recife"
+  },
+  "contact": {
+    "infoTitle": "Informações de Contato",
+    "emailLabel": "E-mail",
+    "phoneLabel": "Telefone",
+    "locationLabel": "Localização",
+    "address": "Sala C122, Centro de Informática (CIn), Universidade Federal de Pernambuco<br>Av. Jorn. Aníbal Fernandes, s/n - Cidade Universitária, 50740-560, Recife, Brasil",
+    "guidelinesTitle": "Antes de Escrever",
+    "guidelinesIntro": "Recebo bastante e-mail sem nenhuma conexão com o que eu faço. Isso ajuda a filtrar — pra você e pra mim.",
+    "ctaButton": "Me envie um e-mail",
+    "mailSubject": "Contato de [seu nome]",
+    "mailBody": "Oi Gusto,\r\n\r\nNome e afiliação:\r\n\r\nQual artigo ou área de pesquisa chamou sua atenção, e por quê:\r\n\r\nO que você está propondo ou sua pergunta:\r\n\r\nTipo de colaboração que você busca (TCC, PIBIC, mestrado, doutorado, pós-doutorado, parceria):\r\n\r\nAbraço,"
   },
   "langToggle": "EN"
 }

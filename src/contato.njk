@@ -1,0 +1,60 @@
+---
+layout: base.njk
+title: Contato
+permalink: /contato/
+---
+{% from "macros.njk" import sectionLabel %}
+
+<section class="container-narrow" style="padding: var(--s16) var(--s8);">
+
+  <div style="margin-bottom: var(--s16);">
+    {{ sectionLabel(('<span data-lang="pt">' + locales.pt.contact.infoTitle + '</span><span data-lang="en">' + locales.en.contact.infoTitle + '</span>')) }}
+    <div class="levels-list">
+      <div class="levels-row">
+        <div class="levels-row__label">{% t "contact.emailLabel" %}</div>
+        <p class="levels-row__text">{% t "home.email" %}</p>
+      </div>
+      <div class="levels-row">
+        <div class="levels-row__label">{% t "contact.phoneLabel" %}</div>
+        <p class="levels-row__text">{% t "home.phone" %}</p>
+      </div>
+      <div class="levels-row">
+        <div class="levels-row__label">{% t "contact.locationLabel" %}</div>
+        <p class="levels-row__text">{% t "contact.address" %}</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-bottom: var(--s16);">
+    {{ sectionLabel(('<span data-lang="pt">' + locales.pt.contact.guidelinesTitle + '</span><span data-lang="en">' + locales.en.contact.guidelinesTitle + '</span>')) }}
+    <p class="how-item__text" style="margin-bottom: var(--s8);">{% t "contact.guidelinesIntro" %}</p>
+    <div class="how-list">
+      {% for item in contact.guidelines %}
+      <div class="how-item">
+        <div class="how-item__bar"></div>
+        <div>
+          <h3 class="how-item__title">{% bi item.title.pt, item.title.en %}</h3>
+          <p class="how-item__text">{% bi item.text.pt, item.text.en %}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="vacancies-box" style="margin-top: var(--s8);">
+      <p>{% bi contact.note.pt, contact.note.en %}</p>
+    </div>
+  </div>
+
+  <div>
+    <a
+      class="btn btn-fill"
+      data-lang="pt"
+      href="mailto:gusto@cin.ufpe.br?subject={{ locales.pt.contact.mailSubject | urlencode | safe }}&amp;body={{ locales.pt.contact.mailBody | urlencode | safe }}"
+    >{{ locales.pt.contact.ctaButton }} →</a>
+    <a
+      class="btn btn-fill"
+      data-lang="en"
+      href="mailto:gusto@cin.ufpe.br?subject={{ locales.en.contact.mailSubject | urlencode | safe }}&amp;body={{ locales.en.contact.mailBody | urlencode | safe }}"
+    >{{ locales.en.contact.ctaButton }} →</a>
+  </div>
+
+</section>

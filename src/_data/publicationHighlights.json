@@ -1,5 +1,8 @@
 [
   { "id": "from-exploration", "icon": "trophy", "label": { "pt": "Prêmio formal", "en": "Formal award" } },
-  { "id": "anthropographics", "icon": "star", "label": { "pt": "Alto impacto", "en": "High impact" } },
-  { "id": "challenges-vis-ed", "icon": "sprout", "label": { "pt": "Artigo fundador de agenda", "en": "Agenda-setting paper" } }
+  { "id": "from-exploration", "icon": "sprout", "label": { "pt": "Artigo fundador de agenda", "en": "Agenda-setting paper" } },
+  { "id": "anthropographics", "icon": "sprout", "label": { "pt": "Artigo fundador de agenda", "en": "Agenda-setting paper" } },
+  { "id": "challenges-vis-ed", "icon": "star", "label": { "pt": "Alto impacto", "en": "High impact" } },
+  { "id": "challenges-vis-ed", "icon": "sprout", "label": { "pt": "Artigo fundador de agenda", "en": "Agenda-setting paper" } },
+  { "id": "ml-eco-feedback", "icon": "sprout", "label": { "pt": "Artigo fundador de agenda", "en": "Agenda-setting paper" } }
 ]

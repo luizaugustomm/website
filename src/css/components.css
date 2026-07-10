@@ -77,6 +77,10 @@
   background: transparent;
 }
 
+/* Inline text link — underline via border-bottom to match the site's other links */
+.inline-link { border-bottom: 1px solid currentColor; text-decoration: none; }
+.inline-link:hover { color: var(--acc); border-bottom-color: var(--acc); }
+
 /* Decorative geometric rule strip (three-shape motif) */
 .geo-strip {
   display: flex;
