@@ -7,7 +7,7 @@ permalink: /
 
 <section class="hero">
   <figure class="hero__photo">
-    <img src="/images/profile.jpg" alt="Luiz Augusto Morais (Gusto)">
+    <img src="{{ '/images/profile.jpg' | url }}" alt="Luiz Augusto Morais (Gusto)">
   </figure>
   <h1 class="hero__name">Luiz Augusto Morais</h1>
   <p class="hero__aka">{% t "home.akaLabel" %}</p>
@@ -18,17 +18,17 @@ permalink: /
 
 <section class="home-ctas">
   <div class="home-ctas__grid">
-    <a class="cta-card card" href="/pesquisa/">
+    <a class="cta-card card" href="{{ '/pesquisa/' | url }}">
       <div class="cta-card__title">{% t "nav.pesquisa" %}</div>
       <p class="cta-card__blurb">{% t "home.ctaBlurbs.pesquisa" %}</p>
       <span class="cta-card__link">{% t "home.goLabel" %} →</span>
     </a>
-    <a class="cta-card card" href="/projetos/">
+    <a class="cta-card card" href="{{ '/projetos/' | url }}">
       <div class="cta-card__title">{% t "nav.projetos" %}</div>
       <p class="cta-card__blurb">{% t "home.ctaBlurbs.projetos" %}</p>
       <span class="cta-card__link">{% t "home.goLabel" %} →</span>
     </a>
-    <a class="cta-card card" href="/oportunidades/">
+    <a class="cta-card card" href="{{ '/oportunidades/' | url }}">
       <div class="cta-card__title">{% t "nav.oportunidades" %}</div>
       <p class="cta-card__blurb">{% t "home.ctaBlurbs.oportunidades" %}</p>
       <span class="cta-card__link">{% t "home.goLabel" %} →</span>

@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ title }} · Luiz Augusto Morais (Gusto)</title>
 <meta name="description" content="{{ description or (locales.pt.home.bio) }}">
-<link rel="stylesheet" href="/css/tokens.css">
-<link rel="stylesheet" href="/css/base.css">
-<link rel="stylesheet" href="/css/components.css">
-<link rel="stylesheet" href="/css/layout.css">
+<link rel="stylesheet" href="{{ '/css/tokens.css' | url }}">
+<link rel="stylesheet" href="{{ '/css/base.css' | url }}">
+<link rel="stylesheet" href="{{ '/css/components.css' | url }}">
+<link rel="stylesheet" href="{{ '/css/layout.css' | url }}">
 <script>
 (function () {
   try {
@@ -28,7 +28,7 @@
 {{ content | safe }}
 </main>
 {% include "footer.njk" %}
-<script src="/js/lang.js" defer></script>
-<script src="/js/nav.js" defer></script>
+<script src="{{ '/js/lang.js' | url }}" defer></script>
+<script src="{{ '/js/nav.js' | url }}" defer></script>
 </body>
 </html>

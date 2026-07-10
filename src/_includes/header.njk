@@ -14,11 +14,11 @@
       {% endif %}
     </div>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-      <a href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>{% t "nav.home" %}</a>
-      <a href="/pesquisa/" {% if page.url == "/pesquisa/" %}aria-current="page"{% endif %}>{% t "nav.pesquisa" %}</a>
-      <a href="/projetos/" {% if page.url == "/projetos/" or page.url.startsWith("/projetos/") %}aria-current="page"{% endif %}>{% t "nav.projetos" %}</a>
-      <a href="/oportunidades/" {% if page.url == "/oportunidades/" %}aria-current="page"{% endif %}>{% t "nav.oportunidades" %}</a>
-      <a href="/contato/" {% if page.url == "/contato/" %}aria-current="page"{% endif %}>{% t "nav.contato" %}</a>
+      <a href="{{ '/' | url }}" {% if page.url == "/" %}aria-current="page"{% endif %}>{% t "nav.home" %}</a>
+      <a href="{{ '/pesquisa/' | url }}" {% if page.url == "/pesquisa/" %}aria-current="page"{% endif %}>{% t "nav.pesquisa" %}</a>
+      <a href="{{ '/projetos/' | url }}" {% if page.url == "/projetos/" or page.url.startsWith("/projetos/") %}aria-current="page"{% endif %}>{% t "nav.projetos" %}</a>
+      <a href="{{ '/oportunidades/' | url }}" {% if page.url == "/oportunidades/" %}aria-current="page"{% endif %}>{% t "nav.oportunidades" %}</a>
+      <a href="{{ '/contato/' | url }}" {% if page.url == "/contato/" %}aria-current="page"{% endif %}>{% t "nav.contato" %}</a>
     </nav>
     <button type="button" class="lang-toggle" data-lang-toggle aria-label="Switch language / Trocar idioma">EN</button>
   </div>

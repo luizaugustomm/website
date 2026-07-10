@@ -13,13 +13,13 @@ eleventyComputed:
 
 <div class="project-detail__bar" style="background:{{ color }};"></div>
 {% if proj.image %}
-<img class="project-detail__teaser" src="{{ proj.image }}" alt="" style="height:280px;">
+<img class="project-detail__teaser" src="{{ proj.image | url }}" alt="" style="height:280px;">
 {% else %}
 <div class="img-placeholder cobogo-pattern cobogo-pattern--{{ proj.type }}" style="height:280px;"></div>
 {% endif %}
 
 <section class="container-narrow" style="padding: var(--s12) var(--s8);">
-  <a class="project-detail__back" href="/projetos/">{% t "projects.backLink" %}</a>
+  <a class="project-detail__back" href="{{ '/projetos/' | url }}">{% t "projects.backLink" %}</a>
 
   <div class="project-card__meta" style="margin-bottom: var(--s6);">
     <span class="chip" style="background:{{ color }};">{% t "projects.type." + proj.type %}</span>
@@ -77,7 +77,7 @@ eleventyComputed:
       <h2 class="project-detail__heading">{% t "projects.outputs" %}</h2>
       <ul class="project-detail__list">
         {% for o in proj.outputs %}
-        <li><a class="project-detail__output-link" href="{{ o.url }}" target="_blank" rel="noopener noreferrer">{{ o.label }}</a></li>
+        <li><a class="project-detail__output-link" href="{{ o.url | url }}" target="_blank" rel="noopener noreferrer">{{ o.label }}</a></li>
         {% endfor %}
       </ul>
     </div>
@@ -88,7 +88,7 @@ eleventyComputed:
   <div class="project-detail__collab">
     <h2 class="project-detail__heading">{% t "projects.collaborationInterest" %}</h2>
     <p class="project-detail__text">{% bi proj.detail.collaborationInterest.pt, proj.detail.collaborationInterest.en %}</p>
-    <a class="project-detail__collab-link" href="/contato/">{% t "projects.collabCta" %} →</a>
+    <a class="project-detail__collab-link" href="{{ '/contato/' | url }}">{% t "projects.collabCta" %} →</a>
   </div>
   {% endif %}
 </section>
@@ -101,7 +101,7 @@ eleventyComputed:
     {% set related = slug | projectBySlug %}
     {% if related %}
     {% set relatedColor = "#27538F" if related.type == "research" else ("#E41010" if related.type == "teaching" else "#25652B") %}
-    <a class="related-project-card" href="/projetos/{{ related.slug }}/">
+    <a class="related-project-card" href="{{ ('/projetos/' + related.slug + '/') | url }}">
       <span class="related-project-card__bar" style="background:{{ relatedColor }};"></span>
       <h3 class="related-project-card__title">{% bi related.title.pt, related.title.en %}</h3>
     </a>

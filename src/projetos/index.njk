@@ -7,11 +7,11 @@ permalink: /projetos/
 
 {% macro projectCard(proj) %}
 {% set color = "#27538F" if proj.type == "research" else ("#E41010" if proj.type == "teaching" else "#25652B") %}
-<a class="project-card" href="/projetos/{{ proj.slug }}/">
+<a class="project-card" href="{{ ('/projetos/' + proj.slug + '/') | url }}">
   <div class="card">
     <div class="project-card__bar" style="background:{{ color }};"></div>
     {% if proj.image %}
-    <img class="project-detail__teaser" src="{{ proj.image }}" alt="" style="height:140px;">
+    <img class="project-detail__teaser" src="{{ proj.image | url }}" alt="" style="height:140px;">
     {% else %}
     <div class="img-placeholder cobogo-pattern cobogo-pattern--{{ proj.type }}" style="height:140px;"></div>
     {% endif %}
