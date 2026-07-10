@@ -29,7 +29,8 @@
   },
   {
     "slug": "suppra",
-    "title": { "pt": "SuPPra / Physicalização de Dados Sustentável", "en": "SuPPra / Sustainable Data Physicalization" },
+    "title": { "pt": "Fisicalizações Sustentáveis", "en": "Sustainable Data Physicalization" },
+    "image": "/images/projects/suppra-teaser.jpg",
     "type": "research",
     "area": "sustainable-hci",
     "startDate": "2022",
@@ -38,11 +39,41 @@
       "pt": "Framework para avaliar sustentabilidade ao longo do ciclo de vida de representações físicas de dados — do design e fabricação ao descarte. Apresenta a matriz SuPPra, ferramenta prática para a área.",
       "en": "A framework for evaluating sustainability across the full lifecycle of physical data representations — from design and fabrication to end-of-life disposal. Introduces the SuPPra matrix, a practical tool for physicalization practitioners."
     },
-    "partners": ["Inria, França", "UFCG, Brasil"],
+    "partners": ["King's College London", "Munster Technological University", "Simon Fraser University", "University of Edinburgh"],
     "outputs": [
       { "label": "CHI 2024 Best Paper", "url": "https://doi.org/10.1145/3613904.3642248" },
-      { "label": "SuPPra Matrix", "url": "#" }
-    ]
+      { "label": "SuPPra Matrix", "url": "/files/suppra-matrix.pdf" }
+    ],
+    "detail": {
+      "recognition": {
+        "icon": "trophy",
+        "pt": "Best Paper Award, CHI 2024",
+        "en": "Best Paper Award, CHI 2024"
+      },
+      "whatItIs": {
+        "pt": "Esse projeto nasceu de uma inquietação: a literatura sobre data physicalization falava bastante de materiais, fabricação, experiência, mas quase nada sobre o que acontece com esses objetos depois. Fui atrás de entender como especialistas realmente lidam com sustentabilidade no dia a dia de seus projetos, e as tensões que isso revela mudaram como eu penso design físico de dados.",
+        "en": "This project grew out of a nagging observation: the data physicalization literature talks a lot about materials, fabrication, and experience, but almost nothing about what happens to these objects afterward. I set out to understand how practitioners actually deal with sustainability in their day to day work, and the tensions that surfaced changed how I think about physical data design."
+      },
+      "keyFindings": {
+        "pt": "Entrevistei pesquisadores, designers e artistas que trabalham com data physicalization, complementando com um survey. O que mais me marcou foi ver o quanto essas decisões são contextuais: não existe uma resposta certa entre custo e sustentabilidade, ou entre durabilidade e estética. Cada projeto negocia isso à sua maneira.",
+        "en": "I interviewed researchers, designers, and artists who work with data physicalization, complemented by a survey. What struck me most was how contextual these decisions are: there is no single right answer between cost and sustainability, or between durability and aesthetics. Every project negotiates this in its own way."
+      },
+      "contributions": [
+        {
+          "pt": "Sustainable Data Physicalization (SDP), um campo de pesquisa que propus na interseção entre sustentabilidade, data physicalization e Sustainable HCI, e que eu continuo construindo ativamente hoje.",
+          "en": "Sustainable Data Physicalization (SDP), a research area I proposed at the intersection of sustainability, data physicalization, and Sustainable HCI, which I continue to actively build today."
+        },
+        {
+          "pt": "A SuPPra Matrix, um instrumento de reflexão (não uma métrica) que cruza as fases do processo de design com dez dimensões de sustentabilidade. Ela não diz o que é certo; ajuda o designer a enxergar os trade-offs que está fazendo.",
+          "en": "The SuPPra Matrix, a reflection tool (not a metric) that crosses design process phases with ten dimensions of sustainability. It does not tell designers what is right; it helps them see the trade-offs they are making."
+        }
+      ],
+      "relatedProjects": [],
+      "collaborationInterest": {
+        "pt": "Tenho interesse em conduzir novas pesquisas que usem a SuPPra Matrix como framework ou que avancem a agenda de SDP. Se você trabalha com sustentabilidade, HCI ou data physicalization e isso ressoa, quero conversar.",
+        "en": "I'm interested in pursuing new research that uses the SuPPra Matrix as a framework or that advances the SDP agenda. If you work with sustainability, HCI, or data physicalization and this resonates with you, let's talk."
+      }
+    }
   },
   {
     "slug": "grand-challenges-vis-education",

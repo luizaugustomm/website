@@ -18,7 +18,10 @@ permalink: /pesquisa/
         {% for pid in area.pubs %}
           {% for pub in publications %}
             {% if pub.id == pid %}
-            <a class="area-card__pub-link" style="color:#27538F;border-bottom:1px solid #27538F;" href="#pub-{{ pub.id }}">{{ pub.title.split(':')[0] }}</a>
+            <a class="area-card__pub-link" href="#pub-{{ pub.id }}">
+              <svg width="7" height="7" viewBox="0 0 8 8" aria-hidden="true"><polygon points="0,0 8,4 0,8" fill="currentColor"/></svg>
+              {{ pub.title.split(':')[0] }}
+            </a>
             {% endif %}
           {% endfor %}
         {% endfor %}

@@ -10,6 +10,7 @@
       {% elif page.url == "/pesquisa/" %}{% t "nav.pesquisa" %}
       {% elif page.url == "/projetos/" or page.url.startsWith("/projetos/") %}{% t "nav.projetos" %}
       {% elif page.url == "/oportunidades/" %}{% t "nav.oportunidades" %}
+      {% elif page.url == "/contato/" %}{% t "nav.contato" %}
       {% endif %}
     </div>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
@@ -17,6 +18,7 @@
       <a href="/pesquisa/" {% if page.url == "/pesquisa/" %}aria-current="page"{% endif %}>{% t "nav.pesquisa" %}</a>
       <a href="/projetos/" {% if page.url == "/projetos/" or page.url.startsWith("/projetos/") %}aria-current="page"{% endif %}>{% t "nav.projetos" %}</a>
       <a href="/oportunidades/" {% if page.url == "/oportunidades/" %}aria-current="page"{% endif %}>{% t "nav.oportunidades" %}</a>
+      <a href="/contato/" {% if page.url == "/contato/" %}aria-current="page"{% endif %}>{% t "nav.contato" %}</a>
     </nav>
     <button type="button" class="lang-toggle" data-lang-toggle aria-label="Switch language / Trocar idioma">EN</button>
   </div>

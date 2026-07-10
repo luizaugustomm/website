@@ -1,0 +1,43 @@
+{
+  "guidelines": [
+    {
+      "title": { "pt": "Me conheça antes de escrever", "en": "Know my work before writing" },
+      "text": {
+        "pt": "Entenda, pelo menos, quais são meus interesses de pesquisa, os projetos que já toquei e alguns dos meus artigos antes de escrever. Isso me mostra que você está aqui pelo trabalho, não porque achou meu contato numa página da universidade.",
+        "en": "Understand, at minimum, my research interests, the projects I've worked on, and some of my papers before writing. That tells me you're here because of the work, not because you found my contact on a university page."
+      }
+    },
+    {
+      "title": { "pt": "Traga algo concreto", "en": "Bring something concrete" },
+      "text": {
+        "pt": "Uma pergunta, um caminho de pesquisa, uma lacuna que você percebeu — isso é ponto de partida. \"Quero trabalhar com você\" sozinho não é.",
+        "en": "A question, a research direction, a gap you noticed — that's a starting point. \"I want to work with you\" on its own isn't."
+      }
+    },
+    {
+      "title": { "pt": "Estabeleça expectativas", "en": "Set expectations" },
+      "text": {
+        "pt": "Diga quanto tempo você tem até precisar de uma resposta ou de uma vaga, que tipo de oportunidade busca — TCC, PIBIC, mestrado, doutorado, pós-doutorado, parceria — e que contrapartida você imagina oferecer. Isso me ajuda a saber se dá pra alinhar as coisas a tempo.",
+        "en": "Say how much time you have before you need an answer or a spot, what kind of opportunity you're after — undergraduate thesis, PIBIC, master's, PhD, postdoc, partnership — and what you imagine offering in return. That helps me know if the timing can actually work."
+      }
+    },
+    {
+      "title": { "pt": "Me dê referências", "en": "Give me references" },
+      "text": {
+        "pt": "Me conte com quem você já trabalhou — orientadores, professores, colegas de grupo — que talvez eu conheça, e por quais instituições ou grupos de pesquisa você já passou. Isso me dá um contexto real de onde você vem, além do que está escrito num currículo.",
+        "en": "Tell me who you've worked with before — advisors, professors, group mates — who I might know, and which institutions or research groups you've been part of. That gives me real context about where you're coming from, beyond what's written on a CV."
+      }
+    },
+    {
+      "title": { "pt": "Bônus: coisas legais que você já fez", "en": "Bonus: cool things you've already done" },
+      "text": {
+        "pt": "Se você já publicou algo na área ou fez algo que talvez me interesse, deixe isso claro — e diga como a gente poderia continuar esse trabalho juntos.",
+        "en": "If you've already published something in the area or done something that might interest me, make that clear — and say how we could take that work further together."
+      }
+    }
+  ],
+  "note": {
+    "pt": "E-mails genéricos, sem nenhuma ligação com minha pesquisa, não recebem resposta. Não é falta de educação — é que não dá para diferenciar interesse real de e-mail em massa, e prefiro gastar esse tempo com quem já demonstrou estar engajado.",
+    "en": "Generic emails with no connection to my research don't get a reply. It's not rudeness — I just can't tell real interest from a mass mailing, and I'd rather spend that time on people who've already shown they're engaged."
+  }
+}
