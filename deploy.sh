@@ -6,9 +6,9 @@ cd "$(dirname "$0")"
 echo "Building site..."
 npx @11ty/eleventy
 
-# [VERIFICAR COM HELPDESK CIn] — confirm SMB address/volume name before first deploy.
-# See https://helpdesk.cin.ufpe.br/servicos/dados-e-hospedagem/areas-privadas-mac
-DEST="/Volumes/[VOLUME-CIn]/public_html"
+# Mount first: Finder > Cmd+K > smb://webserver.cin.ufpe.br/gusto (user cin\gusto).
+# VPN required off-campus. See https://helpdesk.cin.ufpe.br/servicos/dados-e-hospedagem/areas-privadas-mac
+DEST="/Volumes/gusto/public_html"
 
 if [ ! -d "$DEST" ]; then
   echo "Destination not mounted: $DEST"
