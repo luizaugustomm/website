@@ -367,11 +367,10 @@
   gap: var(--s2);
   margin: 0 0 var(--s12);
   padding: var(--s3) var(--s5);
-  border: 2px solid var(--acc);
   font-family: var(--font-ui);
   font-weight: 700;
   font-size: 14px;
-  color: var(--acc);
+  color: var(--fg);
 }
 
 .project-detail__section { margin-bottom: var(--s12); }
@@ -436,7 +435,7 @@
 }
 .project-detail__collab-link:hover { border-bottom-color: var(--acc); }
 
-.related-projects { border-top: 1px solid var(--rule); padding-top: var(--s10) !important; }
+.related-projects { padding-top: var(--s10) !important; }
 .related-projects__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s6); }
 .related-project-card {
   display: block;

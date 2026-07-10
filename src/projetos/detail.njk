@@ -24,7 +24,7 @@ eleventyComputed:
   <div class="project-card__meta" style="margin-bottom: var(--s6);">
     <span class="chip" style="background:{{ color }};">{% t "projects.type." + proj.type %}</span>
     {% if proj.area %}<span class="chip-outline" style="border-color:{{ color }};color:{{ color }};">{% t "areas." + proj.area %}</span>{% endif %}
-    <span class="project-card__dates">{{ proj.startDate }}{% if proj.endDate %}–{{ proj.endDate }}{% else %}<span data-lang="pt">–presente</span><span data-lang="en">–present</span>{% endif %}</span>
+    <span class="project-card__dates">{{ proj.startDate }}{% if proj.endDate and proj.endDate != proj.startDate %}–{{ proj.endDate }}{% elif not proj.endDate %}<span data-lang="pt">–presente</span><span data-lang="en">–present</span>{% endif %}</span>
   </div>
 
   <h1 class="project-detail__title">{% bi proj.title.pt, proj.title.en %}</h1>
@@ -58,7 +58,9 @@ eleventyComputed:
   </div>
   {% endif %}
 
-  <div class="project-detail__grid {% if proj.outputs.length > 0 %}project-detail__grid--split{% endif %}">
+  {% if proj.partners.length > 0 or proj.outputs.length > 0 %}
+  <div class="project-detail__grid {% if proj.partners.length > 0 and proj.outputs.length > 0 %}project-detail__grid--split{% endif %}">
+    {% if proj.partners.length > 0 %}
     <div>
       {{ geoStrip() }}
       <h2 class="project-detail__heading">{% t "projects.partners" %}</h2>
@@ -66,11 +68,12 @@ eleventyComputed:
         {% for p in proj.partners %}
         <li class="project-detail__partner">
           <span class="project-detail__partner-dot" style="background:{{ color }};"></span>
-          {{ p }}
+          {% if p.pt %}{% bi p.pt, p.en %}{% else %}{{ p }}{% endif %}
         </li>
         {% endfor %}
       </ul>
     </div>
+    {% endif %}
     {% if proj.outputs.length > 0 %}
     <div>
       {{ geoStrip() }}
@@ -83,6 +86,7 @@ eleventyComputed:
     </div>
     {% endif %}
   </div>
+  {% endif %}
 
   {% if proj.detail and proj.detail.collaborationInterest %}
   <div class="project-detail__collab">
@@ -94,6 +98,7 @@ eleventyComputed:
 </section>
 
 {% if proj.detail and proj.detail.relatedProjects and proj.detail.relatedProjects.length > 0 %}
+{% include "cobogo-wall.njk" %}
 <section class="container-narrow related-projects" style="padding: 0 var(--s8) var(--s16);">
   <h2 class="project-detail__heading">{% t "projects.relatedProjects" %}</h2>
   <div class="related-projects__grid">
