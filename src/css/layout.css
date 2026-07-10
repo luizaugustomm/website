@@ -367,7 +367,6 @@
   gap: var(--s2);
   margin: 0 0 var(--s12);
   padding: var(--s3) var(--s5);
-  border: 2px solid var(--acc);
   font-family: var(--font-ui);
   font-weight: 700;
   font-size: 14px;
